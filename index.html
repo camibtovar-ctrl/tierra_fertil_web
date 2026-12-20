@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tierra fértil: productos naturales para acompañar la maternidad y el crecimiento de tu bebé.">
+  <title>Tierra fértil | Maternidad y crianza natural</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">Envíos a todo el país · Envío gratis en compras seleccionadas</div>
+  <header class="site-header">
+   <a class="brand" href="#inicio">
+    <img src="assets/Tierra-Fertil-Logo.png" alt="Tierra fértil">
+</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+    <nav id="mainNav">
+      <a href="#inicio" class="active">Inicio</a><a href="#tienda">Tienda</a>
+      <a href="#historia">Nuestra historia</a><a href="#comunidad">Nuestra comunidad</a><a href="#contacto">Contacto</a>
+    </nav>
+    <div class="header-actions">
+      <label class="search"><input id="searchInput" type="search" placeholder="Buscar..." aria-label="Buscar productos"><span>⌕</span></label>
+      <button class="icon-button" aria-label="Mi cuenta" title="Mi cuenta">♙</button>
+      <button class="cart-button" id="cartTop">🛒 <span>Carrito</span><b id="cartCount">0</b></button>
+    </div>
+  </header>
+
+  <main id="homeView">
+    <section class="hero" id="inicio">
+      <div class="leaf leaf-one">❧</div><div class="leaf leaf-two">❧</div>
+      <div class="hero-copy">
+        <p class="eyebrow">Crianza consciente · Amor natural</p>
+        <h1>Acompañamos tu maternidad<br>y el crecimiento de tu bebé</h1>
+        <p>Productos naturales, hechos con amor</p>
+        <a class="pill-button" href="#tienda">Explorar tienda</a>
+      </div>
+      <img class="hero-photo" src="assets/hero-mother.jpg" alt="Mamá abrazando a su bebé">
+    </section>
+
+    <section class="store-section section-wrap" id="tienda">
+      <div class="section-heading"><h2>Tienda</h2><p>Encuentra lo que necesitas</p></div>
+      <div class="category-grid">
+        <a class="category-card pink" href="#productos" data-filter="mama"><img src="assets/icon-mama.jpg" alt=""><span><strong>Productos<br>para mamá</strong></span></a>
+      <a class="category-card green" href="bebes.html">
+  <img src="assets/icon-bebe.jpg" alt="">
+  <span>
+    <strong>Productos<br>para bebé</strong>
+  </span>
+</a>
+        <a class="category-card green" href="#productos" data-filter="ilustraciones"><img src="assets/icon-tarjetas.jpg" alt=""><span><strong>Ilustraciones<br>y tarjetas</strong></span></a>
+        <a class="category-card pink" href="#productos" data-filter="regalos"><img src="assets/icon-regalo.jpg" alt=""><span><strong>Regalos<br>especiales</strong></span></a>
+      </div>
+      <div class="products show" id="productos">
+        
+<article class="product-card" data-category="bebe mama" data-name="Manta de algodón orgánico">
+  <div class="product-art">🌸</div>
+  <div>
+    <span class="tag">Mamá y bebé</span>
+    <h3>Manta de algodón orgánico</h3>
+    <p class="price">$45.000</p>
+    <button class="add-button" data-id="manta">Agregar al carrito</button>
+  </div>
+</article>
+
+<article class="product-card" data-category="bebe" data-name="Babero de tela suave">
+  <div class="product-art">🧸</div>
+  <div>
+    <span class="tag">Bebé</span>
+    <h3>Babero de tela suave</h3>
+    <p class="price">$25.000</p>
+    <button class="add-button" data-id="babero">Agregar al carrito</button>
+  </div>
+</article>
+
+<article class="product-card" data-category="bebe" data-name="Juguete sensorial artesanal">
+  <div class="product-art">🌼</div>
+  <div>
+    <span class="tag">Bebé</span>
+    <h3>Juguete sensorial artesanal</h3>
+    <p class="price">$35.000</p>
+    <button class="add-button" data-id="juguete">Agregar al carrito</button>
+  </div>
+</article>
+
+<article class="product-card" data-category="bebe regalos" data-name="Caja de regalo bienvenida">
+  <div class="product-art">🎁</div>
+  <div>
+    <span class="tag">Regalos</span>
+    <h3>Caja de regalo bienvenida</h3>
+    <p class="price">$75.000</p>
+    <button class="add-button" data-id="regalo">Agregar al carrito</button>
+  </div>
+</article>
+
+<article class="product-card" data-category="mama" data-name="Kit de autocuidado para mamá">
+  <div class="product-art">🛁</div>
+  <div>
+    <span class="tag">Mamá</span>
+    <h3>Kit de autocuidado para mamá</h3>
+    <p class="price">$58.000</p>
+    <button class="add-button" data-id="autocuidado">Agregar al carrito</button>
+  </div>
+</article>
+
+<article class="product-card" data-category="ilustraciones" data-name="Lámina botánica decorativa">
+  <div class="product-art">🌷</div>
+  <div>
+    <span class="tag">Ilustraciones</span>
+    <h3>Lámina botánica decorativa</h3>
+    <p class="price">$32.000</p>
+    <button class="add-button" data-id="lamina">Agregar al carrito</button>
+  </div>
+</article>
+
+<article class="product-card" data-category="ilustraciones regalos" data-name="Kit de tarjetas ilustradas">
+  <div class="product-art">🎨</div>
+  <div>
+    <span class="tag">Ilustraciones</span>
+    <h3>Kit de tarjetas ilustradas</h3>
+    <p class="price">$22.000</p>
+    <button class="add-button" data-id="tarjetasilustradas">Agregar al carrito</button>
+  </div>
+</article>
+
+<article class="product-card" data-category="bebe" data-name="Manta de algodón orgánico">
+  <div class="product-art">🧵</div>
+  <div>
+    <span class="tag">Bebé</span>
+    <h3>Manta de algodón orgánico - Edición especial</h3>
+    <p class="price">$45.000</p>
+    <button class="add-button" data-id="manta">Agregar al carrito</button>
+  </div>
+</article>
+
+      </div>
+    </section>
+
+    <section class="story-section" id="historia">
+      <div class="story-inner">
+        <div><h2>Nuestra historia</h2><p>Un espacio creado para acompañarte en cada etapa<br>con amor, respeto y cuidado natural.</p><a class="pill-button" href="#comunidad">Conócenos más</a></div>
+        <img src="assets/family.jpg" alt="Familia compartiendo un momento con su bebé">
+      </div>
+    </section>
+
+    <section class="community-section section-wrap" id="comunidad">
+      <div class="section-heading"><h2>Nuestra comunidad</h2></div>
+      <div class="community-grid">
+        <a href="#contacto" class="community-card"><span class="tag">▣ Blog</span><h3>Historias, consejos y crianza respetuosa</h3><p>Inspírate de lecturas con historias, consejos y aprendizajes de manejo y crianza respetuosa.</p></a>
+        <a href="#contacto" class="community-card"><span class="tag">▣ Rutinas</span><h3>Rutinas y bienestar para el día a día</h3><p>Rutinas y bienestar para el día a día. Cuando a los bebés y niños pequeños les hace bien un día con compañía.</p></a>
+      </div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contacto">
+      <div class="contact-intro"><h2>Contacto</h2><p>¿Tienes dudas? Escríbenos</p></div>
+      <form id="contactForm" class="contact-form">
+        <h3>Formulario de contacto</h3>
+        <div class="form-row"><input name="nombre" placeholder="Nombre" required><input name="email" type="email" placeholder="Correo electrónico" required></div>
+        <textarea name="mensaje" placeholder="Mensaje" rows="2" required></textarea>
+        <button class="pill-button" type="submit">Enviar mensaje</button><p class="form-feedback" id="contactFeedback" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <main id="checkoutView" class="checkout-view hidden">
+    <div class="checkout-top"><a class="brand" href="#inicio">❀ Tierra fértil</a><span>·</span><strong>Proceso de compra</strong></div>
+    <div class="steps"><div class="step active"><b>1</b><span>Carrito</span></div><i></i><div class="step"><b>2</b><span>Datos y envío</span></div><i></i><div class="step"><b>3</b><span>Pago</span></div><i></i><div class="step"><b>4</b><span>Confirmación</span></div></div>
+    <div class="checkout-grid">
+      <section class="checkout-panel cart-panel" id="stepCart">
+        <h3>Carrito de compras</h3><div id="cartItems"></div>
+        <div class="totals"><p><span>Subtotal:</span><b id="subtotal">$0</b></p><p><span>Envío:</span><b id="shippingDisplay">Por calcular</b></p><p class="grand-total"><span>Total:</span><b id="cartTotal">$0</b></p></div>
+        <button class="pill-button wide" id="toShipping">Continuar compra →</button>
+      </section>
+      <section class="checkout-panel hidden" id="stepShipping">
+        <h3>Datos de envío</h3>
+        <form id="shippingForm">
+          <input name="fullName" placeholder="Nombre completo" required>
+          <input name="phone" placeholder="Teléfono" required>
+          <input name="address" placeholder="Dirección de entrega" required>
+          <input name="city" placeholder="Ciudad / Departamento" required>
+          <h4>Opciones de envío</h4>
+          <label class="choice"><input type="radio" name="shipping" value="8000" checked> Envío estándar (2–4 días) · $8.000</label>
+          <label class="choice"><input type="radio" name="shipping" value="15000"> Envío express (1–2 días) · $15.000</label>
+          <p class="totals grand-total">Total con envío: <b id="shippingTotal">$71.000</b></p>
+          <button class="pill-button wide" type="submit">Continuar al pago →</button>
+        </form>
+      </section>
+      <section class="checkout-panel hidden" id="stepPayment">
+        <h3>Método de pago</h3>
+        <form id="paymentForm">
+          <label class="choice"><input type="radio" name="payment" value="Tarjeta de crédito / débito" checked> 💳 Tarjeta de crédito / débito <small>VISA · Mastercard</small></label>
+          <label class="choice"><input type="radio" name="payment" value="PSE / Transferencia bancaria"> PSE / Transferencia bancaria</label>
+          <label class="choice"><input type="radio" name="payment" value="Nequi / Daviplata"> Nequi / Daviplata</label>
+          <label class="choice"><input type="radio" name="payment" value="Pago contra entrega"> Pago contra entrega</label>
+          <div class="summary"><strong>Resumen:</strong><b id="paymentTotal">$71.000</b><small>Pago 100% seguro</small></div>
+          <button class="pill-button wide" type="submit">Pagar ahora (<span id="payButtonTotal">$71.000</span>)</button>
+        </form>
+      </section>
+      <section class="checkout-panel confirmation hidden" id="stepDone">
+        <div class="success-icon">✓</div><h3>¡Pedido confirmado!</h3><h2>¡Gracias por tu compra!</h2>
+        <div class="order-info"><b id="orderNumber">Pedido TF-000000</b><p id="orderDate"></p><p id="orderAmount"></p><small>Enviaremos los detalles a tu correo.</small></div>
+        <div class="gift">🎁</div><button class="pill-button wide" id="backToShop">Volver a la tienda</button>
+      </section>
+    </div>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
